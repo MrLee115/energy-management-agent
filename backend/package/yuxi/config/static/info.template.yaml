@@ -1,0 +1,58 @@
+# 单位信息配置文件
+# 用于配置网站的基本信息、品牌信息等
+
+# 组织信息
+organization:
+  name: "能源管理Agent"        # 完整组织名称
+  logo: "/favicon.svg"       # Logo文件路径（放在 web/public 目录下）
+  avatar: "/avatar.jpg"      # 头像文件路径（放在 web/public 目录下）
+  login_bg: "/login-bg.jpg"  # 登录背景图片路径（放在 web/public 目录下）
+
+# 项目信息
+branding:
+  name: "能源管理Agent"
+  title: "让能源管理更智能、更高效、更可控"     # 系统标题
+  subtitle: "基于 AI Agent 的能源管理与分析平台"          # 副标题（subtitles 为空时使用）
+  subtitles:
+    - "基于 AI Agent 的能源管理与分析平台"
+    - "统一管理能源数据、设备监控与智能分析"
+    - "让能耗可监控，让数据可分析，让决策可优化"
+    - "让设备可互联，让流程可编排，让运维可协同"
+    - "让能源可追溯，让效率可提升，让成本可降低"
+
+features:
+  - label: "能源监控"
+    value: "7×24h"
+    description: "全天候能源数据实时监控与告警"
+    icon: "monitor"
+  - label: "智能分析"
+    value: "AI驱动"
+    description: "基于大模型的能源数据分析与优化建议"
+    icon: "analysis"
+  - label: "设备管理"
+    value: "多协议"
+    description: "支持主流工业协议的设备接入管理"
+    icon: "device"
+  - label: "开源协议"
+    value: "MIT License"
+    description: "完全免费，支持商业使用"
+    icon: "license"
+
+actions:
+  - name: "快速开始"
+    icon: "docs"
+    url: "/intro/quick-start"
+  - name: "使用文档"
+    icon: "docs"
+    url: "/"
+  - name: "功能反馈"
+    icon: "issue"
+    url: ""
+
+
+
+# 页脚信息
+footer:
+  copyright: "© 能源管理Agent 2026 v{{YUXI_VERSION}}"
+  user_agreement_url: "/protocols/user-agreement.template.html"
+  privacy_policy_url: "/protocols/privacy-policy.template.html"
